@@ -1,144 +1,5 @@
 [
   {
-    "id": "12690867807",
-    "title": "DevNet upgrades to Splice 0.10.4",
-    "start": "2026-11-30",
-    "end": "2026-11-30",
-    "description": "",
-    "status": "Confirmed",
-    "network": "DevNet",
-    "type": "Weekly Upgrades",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.3",
-    "minDarVersions": [
-      {
-        "package": "amulet",
-        "version": "0.1.25"
-      },
-      {
-        "package": "amuletNameService",
-        "version": "0.1.26"
-      },
-      {
-        "package": "dsoGovernance",
-        "version": "0.1.31"
-      },
-      {
-        "package": "validatorLifecycle",
-        "version": "0.1.10"
-      },
-      {
-        "package": "wallet",
-        "version": "0.1.26"
-      },
-      {
-        "package": "walletPayments",
-        "version": "0.1.25"
-      }
-    ],
-    "dev": false
-  },
-  {
-    "id": "12690957648",
-    "title": "TestNet upgrades to Splice 0.10.3",
-    "start": "2026-11-30",
-    "end": "2026-11-30",
-    "description": "",
-    "status": "Confirmed",
-    "network": "TestNet",
-    "type": "Weekly Upgrades",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.2",
-    "minDarVersions": [
-      {
-        "package": "amulet",
-        "version": "0.1.25"
-      },
-      {
-        "package": "amuletNameService",
-        "version": "0.1.26"
-      },
-      {
-        "package": "dsoGovernance",
-        "version": "0.1.31"
-      },
-      {
-        "package": "validatorLifecycle",
-        "version": "0.1.10"
-      },
-      {
-        "package": "wallet",
-        "version": "0.1.26"
-      },
-      {
-        "package": "walletPayments",
-        "version": "0.1.25"
-      }
-    ],
-    "dev": false
-  },
-  {
-    "id": "12690867758",
-    "title": "MainNet upgrades to Splice 0.10.2",
-    "start": "2026-11-30",
-    "end": "2026-11-30",
-    "description": "",
-    "status": "Confirmed",
-    "network": "MainNet",
-    "type": "Weekly Upgrades",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.1",
-    "minDarVersions": [
-      {
-        "package": "amulet",
-        "version": "0.1.25"
-      },
-      {
-        "package": "amuletNameService",
-        "version": "0.1.26"
-      },
-      {
-        "package": "dsoGovernance",
-        "version": "0.1.31"
-      },
-      {
-        "package": "validatorLifecycle",
-        "version": "0.1.10"
-      },
-      {
-        "package": "wallet",
-        "version": "0.1.26"
-      },
-      {
-        "package": "walletPayments",
-        "version": "0.1.25"
-      }
-    ],
-    "dev": false
-  },
-  {
-    "id": "13516569683",
-    "title": "CILR LSU for Splice 0.11.0",
-    "start": "2026-11-30",
-    "end": "2026-11-30",
-    "description": "",
-    "status": "Confirmed",
-    "network": "",
-    "type": "",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.11",
-    "minValidatorSpliceVersion": null,
-    "minDarVersions": [],
-    "dev": true
-  },
-  {
     "id": "12690943471",
     "title": "TestNet: Breaking configuration changes introduced by Splice 0.10.x take effect",
     "start": "2026-12-01 09:00",
@@ -18794,5 +18655,144 @@
     "minValidatorSpliceVersion": null,
     "minDarVersions": [],
     "dev": false
+  },
+  {
+    "id": "12690957648",
+    "title": "TestNet upgrades to Splice 0.10.3",
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "description": "",
+    "status": "Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": "0.10.2",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
+    "dev": false
+  },
+  {
+    "id": "12690867807",
+    "title": "DevNet upgrades to Splice 0.10.4",
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "description": "",
+    "status": "Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": "0.10.3",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
+    "dev": false
+  },
+  {
+    "id": "12690867758",
+    "title": "MainNet upgrades to Splice 0.10.2",
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "description": "",
+    "status": "Confirmed",
+    "network": "MainNet",
+    "type": "Weekly Upgrades",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": "0.10.1",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
+    "dev": false
+  },
+  {
+    "id": "13516569683",
+    "title": "CILR LSU for Splice 0.11.0",
+    "start": "2026-11-30",
+    "end": "2026-11-30",
+    "description": "",
+    "status": "Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.11",
+    "minValidatorSpliceVersion": null,
+    "minDarVersions": [],
+    "dev": true
   }
 ]
