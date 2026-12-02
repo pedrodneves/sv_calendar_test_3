@@ -1,37 +1,5 @@
 [
   {
-    "id": "12690943471",
-    "title": "TestNet: Breaking configuration changes introduced by Splice 0.10.x take effect",
-    "start": "2026-12-01 09:00",
-    "end": "2026-12-01 09:00",
-    "description": "",
-    "status": "Confirmed",
-    "network": "TestNet",
-    "type": "Other Network Configuration Change",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.10",
-    "minValidatorSpliceVersion": null,
-    "minDarVersions": [],
-    "dev": false
-  },
-  {
-    "id": "12690976431",
-    "title": "MainNet: Daml models introduced by Splice 0.10.x take effect",
-    "start": "2026-12-01 09:00",
-    "end": "2026-12-01 09:00",
-    "description": "",
-    "status": "Confirmed",
-    "network": "MainNet",
-    "type": "Splice Daml Model Effectivity",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.10",
-    "minValidatorSpliceVersion": null,
-    "minDarVersions": [],
-    "dev": false
-  },
-  {
     "id": "13516582136",
     "title": "Cut Canton & WG releases for Splice 0.11.0",
     "start": "2026-12-02",
@@ -18794,5 +18762,37 @@
     "minValidatorSpliceVersion": null,
     "minDarVersions": [],
     "dev": true
+  },
+  {
+    "id": "12690943471",
+    "title": "TestNet: Breaking configuration changes introduced by Splice 0.10.x take effect",
+    "start": "2026-12-01 09:00",
+    "end": "2026-12-01 09:00",
+    "description": "",
+    "status": "Confirmed",
+    "network": "TestNet",
+    "type": "Other Network Configuration Change",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": null,
+    "minDarVersions": [],
+    "dev": false
+  },
+  {
+    "id": "12690976431",
+    "title": "MainNet: Daml models introduced by Splice 0.10.x take effect",
+    "start": "2026-12-01 09:00",
+    "end": "2026-12-01 09:00",
+    "description": "",
+    "status": "Confirmed",
+    "network": "MainNet",
+    "type": "Splice Daml Model Effectivity",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": null,
+    "minDarVersions": [],
+    "dev": false
   }
 ]
