@@ -1,21 +1,5 @@
 [
   {
-    "id": "13516582136",
-    "title": "Cut Canton & WG releases for Splice 0.11.0",
-    "start": "2026-12-02",
-    "end": "2026-12-02",
-    "description": "",
-    "status": "Confirmed",
-    "network": "",
-    "type": "",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.11",
-    "minValidatorSpliceVersion": null,
-    "minDarVersions": [],
-    "dev": true
-  },
-  {
     "id": "13516580732",
     "title": "Cut Splice 0.11.0",
     "start": "2026-12-03",
@@ -18794,5 +18778,21 @@
     "minValidatorSpliceVersion": null,
     "minDarVersions": [],
     "dev": false
+  },
+  {
+    "id": "13516582136",
+    "title": "Cut Canton & WG releases for Splice 0.11.0",
+    "start": "2026-12-02",
+    "end": "2026-12-02",
+    "description": "",
+    "status": "Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.11",
+    "minValidatorSpliceVersion": null,
+    "minDarVersions": [],
+    "dev": true
   }
 ]
