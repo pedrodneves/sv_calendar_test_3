@@ -1,5 +1,26 @@
 [
   {
+    "id": "13734295785",
+    "title": "DevNet Upgrades 0.10.5",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "description": "",
+    "status": "Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
+        "version": "0.1.25"
+      }
+    ],
+    "dev": false
+  },
+  {
     "id": "13018640867",
     "title": "TestNet upgrades to Splice 0.10.5",
     "start": "2026-12-07",
@@ -131,7 +152,12 @@
     "dependsOn": [],
     "minorVersion": "0.10",
     "minValidatorSpliceVersion": "0.10.5",
-    "minDarVersions": [],
+    "minDarVersions": [
+      {
+        "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -147,7 +173,12 @@
     "dependsOn": [],
     "minorVersion": "0.10",
     "minValidatorSpliceVersion": "0.10.5",
-    "minDarVersions": [],
+    "minDarVersions": [
+      {
+        "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
