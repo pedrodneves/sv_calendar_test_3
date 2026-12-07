@@ -87,7 +87,7 @@
     "start": "2026-12-07",
     "end": "2026-12-07",
     "description": "",
-    "status": "Confirmed",
+    "status": "Cancelled",
     "network": "DevNet",
     "type": "Weekly Upgrades",
     "category": "general",
@@ -109,8 +109,13 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": null,
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -125,7 +130,7 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": null,
+    "minValidatorSpliceVersion": "0.10.5",
     "minDarVersions": [],
     "dev": false
   },
@@ -141,7 +146,7 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": null,
+    "minValidatorSpliceVersion": "0.10.5",
     "minDarVersions": [],
     "dev": false
   },
