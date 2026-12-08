@@ -43,7 +43,7 @@
   },
   {
     "id": "12690943575",
-    "title": "MainNet: Topology Freeze (0.10.x Required) (December 2026)",
+    "title": "MainNet: Topology Freeze (10.5 Required) (December 2026)",
     "start": "2026-12-11 09:00",
     "end": "2026-12-11 09:00",
     "description": "",
@@ -64,7 +64,7 @@
   },
   {
     "id": "12690852435",
-    "title": "MainNet: Logical Synchronizer Upgrade (0.10.x Required) (December 2026)",
+    "title": "MainNet: Logical Synchronizer Upgrade (10.5 Required) (December 2026)",
     "start": "2026-12-12 09:00",
     "end": "2026-12-12 09:00",
     "description": "Adopts protocol version 37",
