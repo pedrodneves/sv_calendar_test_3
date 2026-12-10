@@ -11,7 +11,7 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.5",
+    "minValidatorSpliceVersion": "0.10.4",
     "minDarVersions": [
       {
         "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
@@ -32,8 +32,33 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.6",
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -48,8 +73,33 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.6",
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -64,7 +114,7 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.5",
+    "minValidatorSpliceVersion": "0.10.4",
     "minDarVersions": [
       {
         "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
@@ -84,7 +134,7 @@
     "type": "",
     "category": "general",
     "dependsOn": [],
-    "minorVersion": null,
+    "minorVersion": "0.11",
     "minValidatorSpliceVersion": null,
     "minDarVersions": [],
     "dev": true
@@ -101,7 +151,7 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.5",
+    "minValidatorSpliceVersion": "0.10.4",
     "minDarVersions": [
       {
         "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
@@ -122,8 +172,33 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.6",
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -138,8 +213,33 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.6",
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -154,8 +254,33 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.6",
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -186,8 +311,33 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.6",
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -202,8 +352,33 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.6",
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -218,8 +393,33 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.6",
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -234,8 +434,33 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.6",
-    "minDarVersions": [],
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
     "dev": false
   },
   {
@@ -18859,7 +19084,7 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.5",
+    "minValidatorSpliceVersion": "0.10.4",
     "minDarVersions": [
       {
         "package": "amulet",
@@ -18916,7 +19141,7 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.5",
+    "minValidatorSpliceVersion": "0.10.4",
     "minDarVersions": [
       {
         "package": "amulet",
@@ -18957,7 +19182,7 @@
     "category": "general",
     "dependsOn": [],
     "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.5",
+    "minValidatorSpliceVersion": null,
     "minDarVersions": [
       {
         "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
@@ -18977,7 +19202,7 @@
     "type": "",
     "category": "general",
     "dependsOn": [],
-    "minorVersion": null,
+    "minorVersion": "3.7",
     "minValidatorSpliceVersion": null,
     "minDarVersions": [],
     "dev": true
@@ -18993,8 +19218,8 @@
     "type": "",
     "category": "general",
     "dependsOn": [],
-    "minorVersion": null,
-    "minValidatorSpliceVersion": null,
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": "0.10.5",
     "minDarVersions": [],
     "dev": true
   }
