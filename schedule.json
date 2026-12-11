@@ -21,88 +21,6 @@
     "dev": false
   },
   {
-    "id": "13734383763",
-    "title": "DevNet upgrades to Splice 0.10.6",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "description": "",
-    "status": "Confirmed",
-    "network": "DevNet",
-    "type": "Weekly Upgrades",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.5",
-    "minDarVersions": [
-      {
-        "package": "amulet",
-        "version": "0.1.25"
-      },
-      {
-        "package": "amuletNameService",
-        "version": "0.1.26"
-      },
-      {
-        "package": "dsoGovernance",
-        "version": "0.1.31"
-      },
-      {
-        "package": "validatorLifecycle",
-        "version": "0.1.10"
-      },
-      {
-        "package": "wallet",
-        "version": "0.1.26"
-      },
-      {
-        "package": "walletPayments",
-        "version": "0.1.25"
-      }
-    ],
-    "dev": false
-  },
-  {
-    "id": "13734476655",
-    "title": "TestNet upgrades to Splice 0.10.6",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "description": "",
-    "status": "Confirmed",
-    "network": "TestNet",
-    "type": "Weekly Upgrades",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.5",
-    "minDarVersions": [
-      {
-        "package": "amulet",
-        "version": "0.1.25"
-      },
-      {
-        "package": "amuletNameService",
-        "version": "0.1.26"
-      },
-      {
-        "package": "dsoGovernance",
-        "version": "0.1.31"
-      },
-      {
-        "package": "validatorLifecycle",
-        "version": "0.1.10"
-      },
-      {
-        "package": "wallet",
-        "version": "0.1.26"
-      },
-      {
-        "package": "walletPayments",
-        "version": "0.1.25"
-      }
-    ],
-    "dev": false
-  },
-  {
     "id": "12690943575",
     "title": "MainNet: Topology Freeze (0.10.5 Required) (December 2026)",
     "start": "2026-12-11 09:00",
@@ -19222,5 +19140,87 @@
     "minValidatorSpliceVersion": "0.10.5",
     "minDarVersions": [],
     "dev": true
+  },
+  {
+    "id": "13734476655",
+    "title": "TestNet upgrades to Splice 0.10.6",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "description": "",
+    "status": "Confirmed",
+    "network": "TestNet",
+    "type": "Weekly Upgrades",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
+    "dev": false
+  },
+  {
+    "id": "13734383763",
+    "title": "DevNet upgrades to Splice 0.10.6",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "description": "",
+    "status": "Confirmed",
+    "network": "DevNet",
+    "type": "Weekly Upgrades",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": "0.10.5",
+    "minDarVersions": [
+      {
+        "package": "amulet",
+        "version": "0.1.25"
+      },
+      {
+        "package": "amuletNameService",
+        "version": "0.1.26"
+      },
+      {
+        "package": "dsoGovernance",
+        "version": "0.1.31"
+      },
+      {
+        "package": "validatorLifecycle",
+        "version": "0.1.10"
+      },
+      {
+        "package": "wallet",
+        "version": "0.1.26"
+      },
+      {
+        "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
+    "dev": false
   }
 ]
