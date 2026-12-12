@@ -21,43 +21,6 @@
     "dev": false
   },
   {
-    "id": "12690943575",
-    "title": "MainNet: Topology Freeze (0.10.5 Required) (December 2026)",
-    "start": "2026-12-11 09:00",
-    "end": "2026-12-11 09:00",
-    "description": "",
-    "status": "Confirmed",
-    "network": "MainNet",
-    "type": "Protocol Upgrades (LSU)",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.10",
-    "minValidatorSpliceVersion": "0.10.4",
-    "minDarVersions": [
-      {
-        "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
-        "version": "0.1.25"
-      }
-    ],
-    "dev": false
-  },
-  {
-    "id": "13734814402",
-    "title": "Cut Splice 0.11.0",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "description": "",
-    "status": "Confirmed",
-    "network": "",
-    "type": "",
-    "category": "general",
-    "dependsOn": [],
-    "minorVersion": "0.11",
-    "minValidatorSpliceVersion": null,
-    "minDarVersions": [],
-    "dev": true
-  },
-  {
     "id": "12690852435",
     "title": "MainNet: Logical Synchronizer Upgrade (0.10.5 Required) (December 2026)",
     "start": "2026-12-12 09:00",
@@ -19218,6 +19181,43 @@
       },
       {
         "package": "walletPayments",
+        "version": "0.1.25"
+      }
+    ],
+    "dev": false
+  },
+  {
+    "id": "13734814402",
+    "title": "Cut Splice 0.11.0",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "description": "",
+    "status": "Confirmed",
+    "network": "",
+    "type": "",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.11",
+    "minValidatorSpliceVersion": null,
+    "minDarVersions": [],
+    "dev": true
+  },
+  {
+    "id": "12690943575",
+    "title": "MainNet: Topology Freeze (0.10.5 Required) (December 2026)",
+    "start": "2026-12-11 09:00",
+    "end": "2026-12-11 09:00",
+    "description": "",
+    "status": "Confirmed",
+    "network": "MainNet",
+    "type": "Protocol Upgrades (LSU)",
+    "category": "general",
+    "dependsOn": [],
+    "minorVersion": "0.10",
+    "minValidatorSpliceVersion": "0.10.4",
+    "minDarVersions": [
+      {
+        "package": "amulet 0.1.25 amuletNameService 0.1.26 dsoGovernance 0.1.31 validatorLifecycle 0.1.10 wallet 0.1.26 walletPayments",
         "version": "0.1.25"
       }
     ],
