@@ -160,6 +160,11 @@ h1 { margin: 0; font-size: 38px; letter-spacing: -1px; }
   transition: opacity 0.15s;
 }
 .header-logo-link:hover .header-logo { opacity: 0.8; }
+/* The logo's diamonds are outlined in the background colour, so each theme
+   needs its own file: Dark (near-black lines) or Light (white lines). */
+.header-logo--light,
+:root[data-theme="light"] .header-logo--dark { display: none; }
+:root[data-theme="light"] .header-logo--light { display: block; }
 .header-divider {
   width: 1px;
   align-self: stretch;   /* matches the height of the taller neighbor */

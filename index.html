@@ -21,7 +21,7 @@
   </script>
 
   <!-- CSS now lives in its own file (was previously inline). -->
-  <link rel="stylesheet" href="./styles.css?v=41" />
+  <link rel="stylesheet" href="./styles.css?v=42" />
 </head>
 
 <body>
@@ -29,7 +29,11 @@
     <header>
       <div class="header-brand">
         <a class="header-logo-link" href="./" title="Back to the schedule home">
-          <img class="header-logo" src="Canton-Foundation-Logo-Dark.svg"
+          <!-- Two copies of the logo; CSS shows the one whose diamond outlines
+               match the current theme's background. -->
+          <img class="header-logo header-logo--dark" src="Canton-Foundation-Logo-Dark.svg"
+               alt="Canton Foundation" />
+          <img class="header-logo header-logo--light" src="Canton-Foundation-Logo-Light.svg"
                alt="Canton Foundation" />
         </a>
         <div class="header-divider"></div>
